@@ -46,6 +46,11 @@ The Talent Assessment Platform is a comprehensive web application for creating, 
 - AWS services and configuration
 - Monitoring and maintenance
 
+### [Project Plan](Project-Plan)
+- Sprint planning and reviews
+- Development roadmap
+- Milestone tracking
+
 ### [Troubleshooting](Troubleshooting)
 - Common issues and solutions
 - Debug procedures and logs
