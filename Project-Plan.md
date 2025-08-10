@@ -10,7 +10,7 @@ We're modernizing a legacy WordPress talent assessment system into a production-
 - **Add basic email system** for notifications
 - **Upgrade to supported software versions** (PHP 8.1, Laravel 8.x)
 - **Add test coverage** so we can confidently make changes
-- **Implement a few modest new features** that don't break the existing system
+- **Implement a few modest new features** that are iterative in scope, not massively disruptive to the system.
 
 ## Development Work
 
@@ -137,6 +137,8 @@ We're modernizing a legacy WordPress talent assessment system into a production-
 - **Knowledge Transfer**: Comprehensive documentation and knowledge sharing
 
 ## 🔮 Future Roadmap
+
+> **DISREGARD BELOW:** *This is a placeholder. You can ignore all of it. I need to update it with the actual Phase 1, 2 and 3 plan that we discussed.
 
 ### Phase 1: Foundation (Sprints 1-2) ✅📋
 - Basic infrastructure and functionality
