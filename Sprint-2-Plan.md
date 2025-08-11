@@ -1,5 +1,9 @@
 # Sprint 2 Plan: Core Functionality & Modernization
 
+> **CONCERNING ESTIMATES:** *The numeric values are off here but the work to be done is accurate. The estimates suggested are assuming that individual humans are going to be cranking all of this out all of this stuff by hand. So tasks that used to take 8 hours are often done in 1-2 now. But they still give time estimates as though little fingers are typing every character.*
+
+> **CONCERNING THE REPORTS:** *I have a short list of report priorities (360, etc.). My agent found 23+ reports so we're tracking them until they become a problem. If for some reason support of the full list becomes a time vampire, we can stop and have a talk about which ones we want and which ones we can scrap. As far as I can tell, it's not going to be a substantially higher level of effort to grab them all.
+
 ## Sprint Overview
 
 **Sprint Duration:** 1 week  
